@@ -104,6 +104,36 @@ Current technical focus includes **Linux internals, network security, web securi
 <tr>
 <td width="50%" valign="top">
 
+### Interactive Technology Learning Platform
+
+A Persian-first technology learning platform designed around **structured skill development, practical labs, adaptive learning paths, and certification workflows**.
+
+The learning architecture connects educational content, hands-on exercises, skill progression, assessments, mastery tracking, and personalized next steps through a reusable **Skill Graph** model.
+
+Built around **interactive technical labs, prerequisite-aware learning paths, automated exercise evaluation, progress tracking, certification logic, and career-oriented learning infrastructure**.
+
+`Next.js` `TypeScript` `AI Systems` `Learning Architecture` `Interactive Labs`
+
+</td>
+
+<td width="50%" valign="top">
+
+### Automotive Market Intelligence System
+
+A data-driven market intelligence system designed to analyze vehicle listings and extract reliable pricing insights from **noisy real-world market data**.
+
+Built processing pipelines for **listing normalization, duplicate detection, suspicious-listing filtering, outlier analysis, comparable matching, market-based valuation, and confidence scoring**.
+
+The system is designed around evidence-driven pricing and fail-closed behavior when available market data is not reliable enough to support a valuation.
+
+`Python` `FastAPI` `PostgreSQL` `Data Engineering` `Market Intelligence`
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
 ### TAHA.OS
 
 My personal digital space for projects, experiments, engineering notes, and everything I'm building.
@@ -113,22 +143,6 @@ My personal digital space for projects, experiments, engineering notes, and ever
 </td>
 
 <td width="50%" valign="top">
-
-### Iran Auto Market Intelligence
-
-A data-driven platform for analyzing Iran's vehicle market and estimating fair market value from real listings.
-
-The system is built around **multi-source listing ingestion, deduplication, suspicious-listing filtering, outlier detection, vehicle normalization, and a market-based Price Engine**.
-
-Planned product layers include **used-car valuation, price history, vehicle comparison, budget-based recommendations, Deal Score, Listing Trust, fraud detection, and market monitoring**.
-
-`Python` `FastAPI` `PostgreSQL` `Redis` `Next.js` `TypeScript` `ML`
-
-</td>
-</tr>
-
-<tr>
-<td colspan="2" valign="top">
 
 ### Global Digital Pricing Intelligence Engine
 
