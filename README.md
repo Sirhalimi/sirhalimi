@@ -28,12 +28,6 @@ taha@taha-os:~$ whoami
 Taha
 Computer Science Student @ IAU
 
-Focus
-├── Software Engineering
-├── Linux & Systems
-├── Cybersecurity
-├── AI Security
-└── Product Engineering
 ```
 
 I work across **software engineering, systems, automation, and security**, with a focus on building reliable products and production-ready infrastructure.
@@ -45,32 +39,6 @@ Current areas of focus include **Linux, networking, cybersecurity, AI-assisted s
 ## `02 // BUILDING`
 
 <table>
-<tr>
-<td width="50%" valign="top">
-
-### IsThatWorth
-
-A purchase decision intelligence platform built to answer one question:
-
-**Is this actually worth buying?**
-
-Price intelligence, alternatives, timing, confidence, and decision logic.
-
-`Next.js` `FastAPI` `PostgreSQL` `AI` `Data`
-
-</td>
-
-<td width="50%" valign="top">
-
-### AI Office
-
-An AI-native organizational system built around specialized agents, structured workflows, governance, memory, and task execution.
-
-`AI Agents` `Automation` `Governance` `Systems`
-
-</td>
-</tr>
-
 <tr>
 <td width="50%" valign="top">
 
@@ -88,22 +56,6 @@ Built around **supplier integrations, automated procurement, order-state orchest
 
 <td width="50%" valign="top">
 
-### Cybersecurity Projects
-
-Hands-on work focused on **Linux security, networking, incident investigation, traffic analysis, and defensive automation**.
-
-Built and practiced around **network reconnaissance, service enumeration, log and packet analysis, system hardening, basic vulnerability assessment, incident-response workflows, and security-focused scripting**.
-
-Current technical focus includes **Linux internals, network security, web security fundamentals, operational troubleshooting, evidence-driven investigation, and AI security**.
-
-`Linux` `Networking` `Security` `Python` `Nmap` `Wireshark` `Incident Response` `Automation`
-
-</td>
-</tr>
-
-<tr>
-<td width="50%" valign="top">
-
 ### Interactive Technology Learning Platform
 
 A Persian-first technology learning platform designed around **structured skill development, practical labs, adaptive learning paths, and certification workflows**.
@@ -113,20 +65,6 @@ The learning architecture connects educational content, hands-on exercises, skil
 Built around **interactive technical labs, prerequisite-aware learning paths, automated exercise evaluation, progress tracking, certification logic, and career-oriented learning infrastructure**.
 
 `Next.js` `TypeScript` `AI Systems` `Learning Architecture` `Interactive Labs`
-
-</td>
-
-<td width="50%" valign="top">
-
-### Automotive Market Intelligence System
-
-A data-driven market intelligence system designed to analyze vehicle listings and extract reliable pricing insights from **noisy real-world market data**.
-
-Built processing pipelines for **listing normalization, duplicate detection, suspicious-listing filtering, outlier analysis, comparable matching, market-based valuation, and confidence scoring**.
-
-The system is designed around evidence-driven pricing and fail-closed behavior when available market data is not reliable enough to support a valuation.
-
-`Python` `FastAPI` `PostgreSQL` `Data Engineering` `Market Intelligence`
 
 </td>
 </tr>
@@ -139,20 +77,6 @@ The system is designed around evidence-driven pricing and fail-closed behavior w
 My personal digital space for projects, experiments, engineering notes, and everything I'm building.
 
 `Portfolio` `Projects` `Research`
-
-</td>
-
-<td width="50%" valign="top">
-
-### Global Digital Pricing Intelligence Engine
-
-A data platform and API for discovering the **lowest verified price for digital products across different countries, regional storefronts, and purchase channels**.
-
-The system collects and normalizes pricing for subscriptions, gaming services, AI tools, software, and virtual currencies, then compares equivalent plans across markets to identify the cheapest legitimate option. It also tracks **active offers, free trials, regional discounts, renewal costs, price history, taxes, eligibility requirements, freshness, and source confidence** before ranking results.
-
-Built around **official-source collectors, product/SKU normalization, regional market modeling, offer intelligence, FX normalization, evidence provenance, freshness scoring, and ranking logic**.
-
-`Next.js` `TypeScript` `FastAPI` `Python` `PostgreSQL` `Redis` `Playwright` `Docker` `Data Pipelines`
 
 </td>
 </tr>
